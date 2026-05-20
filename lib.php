@@ -196,7 +196,6 @@ function update_users_locations() {
                 if (isset($user->b_id)) {
                     $boumc->id = $user->b_id;
                     $DB->update_record('block_online_users_map', $boumc);
-                    $arr[] = 'Location updated';
                 } else {
                     $DB->insert_record('block_online_users_map', $boumc);
 
@@ -234,7 +233,7 @@ function update_users_locations() {
         }
         if (count($arr) > 0) {
             $admin = get_admin();
-            email_to_user($admin, $admin, 'Location', implode("\r\n", $arr));
+            // TODO: commented email_to_user($admin, $admin, 'Location', implode("\r\n", $arr));
         }
     }
     return true;
