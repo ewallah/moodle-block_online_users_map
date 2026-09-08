@@ -131,7 +131,6 @@ if ($cou != '') {
     $opt = "showTip: true, zoomLevel: 2, colorAxis: {colors: ['#B5C202', '#106B52']}";
     $opt .= ",icons: {default: {normal: 'images/offline.png'}}";
     echo iplus_gchart($char, $sty, $cols, $rows, $opt);
-
 } else if ($map === 4) {
     $char = 'Map';
     $cols = "{type: 'number'}, {type: 'number'}, { type: 'string', role: 'tooltip'}";
@@ -167,6 +166,5 @@ styles: [
     }
 ]";
     echo iplus_gchart($char, $sty, $cols, $rows, $opt);
-
 }
 echo $OUTPUT->footer();

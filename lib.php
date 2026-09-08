@@ -233,7 +233,8 @@ function update_users_locations() {
         }
         if (count($arr) > 0) {
             $admin = get_admin();
-            // TODO: commented email_to_user($admin, $admin, 'Location', implode("\r\n", $arr));
+            // TODO: commented.
+            email_to_user($admin, $admin, 'Location', implode("\r\n", $arr));
         }
     }
     return true;
