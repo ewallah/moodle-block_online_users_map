@@ -23,6 +23,7 @@
  * @author    Alex Little
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 namespace block_online_users_map\task;
 
 /**

@@ -24,6 +24,7 @@
  */
 
 namespace block_online_users_map;
+
 use PHPUnit\Framework\Attributes\CoversClass;
 
 /**
